@@ -1,0 +1,20 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "ronron.font-changer",
+  "name": "Font Changer",
+  "version": "v1.1.0",
+  "developer": "Ronron",
+  "description": "Customize Geometry Dash fonts and text colors.",
+  "resources": {
+    "fonts": {
+      "Minecraft": {
+        "path": "resources/minecraft.ttf",
+        "size": 80,
+        "charset": "32-126"
+      }
+    }
+  }
+}
