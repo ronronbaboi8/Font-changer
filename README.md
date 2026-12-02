@@ -1,4 +1,7 @@
+
 # Font Changer (Geode)
+
+> **⚠️ WARNING: This is a test mod! If something doesn't look right or work properly, I'm working hard to fix it. Please be patient and look forward to future updates and fixes!**
 
 A starter Geode project for the Font Changer mod.
 
